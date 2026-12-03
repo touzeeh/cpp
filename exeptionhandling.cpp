@@ -1,18 +1,25 @@
-#include<iostream>
+#include <iostream>
 using namespace std;
-int main(){
-    int a,b;
-    cout<<" enter a and b"<<endl;
-    cin>>a>>b;
+
+int main()
+{
+    int a, b;
+
+    cout << "Enter two numbers: ";
+    cin >> a >> b;
+
     try
     {
-    if( b==0)
-    { throw b;
-        cout<< "result"<<a/b;
+        if(b == 0)
+            throw b;
 
-    }}
-    catch(int x){
-        cout<<" cant be divided by zero"<<endl;
+        cout << "Result = " << a / b;
     }
+
+    catch(int x)
+    {
+        cout << "Error: Division by zero";
+    }
+
     return 0;
-};
+}

@@ -6,9 +6,9 @@ int main (){
         cin>>a>>b;
     try 
     {   if( b==0)
-        throw b; {
+        throw b; 
         cout<<" RESULT IS "<< a/b<<endl;
-    }}
+    }
     catch( int x ){
         cout<<" cant be divided by zero"<<endl;
     }
